@@ -1,2 +1,3 @@
 # Single-Cycle-RISC-V-RV32I-Processor-Core
 Designed, implemented, and verified a 32-bit Single-Cycle RISC-V (RV32I) processor from scratch in Verilog . Key Technical Contributions: • RTL Design: Developed modular hardware blocks including the Program Counter (PC), Instruction &amp; Data Memories, 32x32 Register File, ALU, Immediate Generator, and Main/ALU Control Units. 
+ISA Support: Implemented full support for RV32I base integer instructions across R, I, S, B, U, and J formats, including byte/half-word/word memory access (LB, LH, LW, SB, SH, SW). • Functional Verification: Built self-checking testbenches in Verilog and verified execution against RISC-V assembly test programs . 
