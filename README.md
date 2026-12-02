@@ -1,6 +1,6 @@
 # Single-Cycle-RISC-V-RV32I-Processor-Core
 
-Designed, implemented, and synthesized a 32-bit Single-Cycle RISC-V (RV32I) processor from scratch in Verilog in Cadence.
+Designed, implemented, and synthesized a 32-bit Single-Cycle RISC-V (RV32I) processor from scratch in Verilog using Cadence.
 
 ### Key Technical Contributions
 
